@@ -34,7 +34,7 @@ CPP-Sorting-Library/
 1. Clone this repository:
 
 ```bash
-git clone: https://github.com/fariskhan20699/cpp-sorting-library/
+git clone: https://github.com/fariskhan20699/cpp-sorting-library/tree/main
 ```
 
 2. Open the project directory:
